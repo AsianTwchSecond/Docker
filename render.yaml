@@ -1,0 +1,10 @@
+
+services:
+  - type: worker
+    name: void-playit-agent
+    runtime: docker
+    plan: free
+    region: singapore
+    envVars:
+      - key: SECRET_KEY
+        sync: false
